@@ -34,4 +34,4 @@ ERP/CRM B2B en production · C# · ASP.NET WebForms · EF Core · SQL Server
 
 ---
 
-📍 Lyon · 📬 ghomashi.hooman@gmail.com
+📍 Lyon · 📬 hoomanghomashi76@gmail.com
