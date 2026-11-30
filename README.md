@@ -1,7 +1,5 @@
 # Houman Ghomashi
 
-# Houman Ghomashi
-
 Passionné par l'écosystème Microsoft — C#, ASP.NET Core, Angular, React.
 J'aime construire des applications qui résolvent de vrais problèmes, from scratch.
 
