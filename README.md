@@ -1,18 +1,24 @@
 # Houman Ghomashi
 
-Passionné par l'écosystème Microsoft — C#, ASP.NET Core, Angular, React.
-J'aime construire des applications qui résolvent de vrais problèmes, from scratch.
+Développeur Full-Stack .NET à Lyon, titulaire d'un Master 2 Informatique (Université Lumière Lyon 2).
+Disponible immédiatement en CDI ou CDD.
 
----
+**Stack :** C#, ASP.NET Core, Entity Framework Core, SQL Server, Angular, React, TypeScript
 
 ## Projets
 
 ### [JobLens](https://github.com/HoomanGhomashi/JobLens)
-Plateforme de recherche d'emploi intelligente — construite parce que j'en avais besoin moi-même.  
-`ASP.NET Core` `Angular` `SQL Server` `Python` `AI APIs`
 
-### [Lexica](https://github.com/HoomanGhomashi/word-vault-47)
-PWA mobile-first pour apprendre le vocabulaire français — offline-first.  
-`React` `TypeScript` `PWA`
+Plateforme de veille emploi. Un moteur Python (Apify, API Claude) collecte et vérifie les offres, les enregistre dans SQL Server, puis une API REST ASP.NET Core 8 alimente un dashboard Angular 21.
 
-📍 Lyon · 📬 hoomanghomashi76@gmail.com
+[Voir la démo](https://job-lens-mocha.vercel.app/overview) (données synthétiques)
+
+### [Lexica](https://github.com/HoomanGhomashi/lexica)
+
+PWA mobile-first pour apprendre le vocabulaire français par répétition espacée, utilisable hors ligne. React 19, TypeScript, Workbox et tests Vitest.
+
+[Voir la démo](https://lexica-lac.vercel.app/?demo=1) (données d'exemple)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/houman-ghomashi) · hoomanghomashi76@gmail.com
